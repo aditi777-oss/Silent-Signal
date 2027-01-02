@@ -4,7 +4,7 @@
  
 ### Find an accessible way. Share the ride. Travel safer.
  
-**Team:** TEAM_NAME • **Campus:** VIT Bhopal
+**Team:** OBSIDIAN • **Campus:** VIT Bhopal
  
 </div>
  
