@@ -5,7 +5,7 @@
 **Access is a journey.** A community-powered campus accessibility map.
 
 ## About the app
-Silent Signal is a campus accessibility project. It is meant to help people find out what to expect at a place before they travel there. This includes wheelchair users, people with temporary injuries, elderly visitors, parents with strollers and new students.
+Silent Signal is a campus accessibility project. It is meant to help people find out what to expect at a place before they travel there. This includes wheelchair users, people with temporary injuries, elderly visitors, parents with strollers.
 
 ## The idea behind it
 A building can be called accessible and still be hard to reach. A ramp may be blocked, a lift may be out of order, or the only step-free entrance may be hard to find. These problems are often "silent": people face them every day, but the information rarely reaches the next visitor.
