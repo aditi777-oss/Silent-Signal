@@ -1,45 +1,65 @@
-# Silent Signal
+<div align="center">
  
-**Team name:** TEAM_NAME
-**Members:** Aditi Bhagat, Vani Yadav, Ayush Nigam, Piyush Hotwani, Aradhya Gupta
+# ♿🚕 Silent Signal
  
-Find an accessible way. Share the ride. Travel safer.
+### Find an accessible way. Share the ride. Travel safer.
  
-## Problem
-- Stairs, broken lifts and blocked paths are often found too late.
+**Team:** TEAM_NAME • **Campus:** VIT Bhopal
+ 
+</div>
+ 
+---
+ 
+## 🚧 The problem
+- A "shortest route" with stairs is useless to a wheelchair user.
+- Broken lifts and blocked paths are often discovered too late.
 - Students travelling alone pay the whole cab fare.
  
-## Solution
-A campus accessibility map combined with student cab sharing, starting at VIT Bhopal.
+## 💡 Our solution
+One app that shows what is waiting on the way and helps students share a cab to get there.
  
-## Working now (prototype)
-- Finds riders going to the same destination within 30 minutes
-- Splits the cab fare
-- Uses sample rides
+## ✅ Status
  
-## Planned
-- Accessibility map and route scoring
-- Cab booking to Bhopal and Indore stops, with commission
-- ₹50 reward for each new, verified barrier report
-- 30-second ad for free users; ₹50 a month removes ads
-- Driver checks, ratings and SOS
+| Feature | Status |
+|---|---|
+| Match riders (same destination, within 30 min) | Working, sample data |
+| Split the fare | Working, sample data |
+| Accessibility map and route scoring | Planned |
+| Cab booking to Bhopal and Indore stops | Planned |
+| ₹50 reward per new verified barrier report | Planned |
+| Driver checks, ratings, SOS | Planned |
  
-## Tech stack
-Python, Flask, HTML, CSS, JavaScript, Docker
+## ⚙️ How ride matching works
+```mermaid
+flowchart LR
+  A[Enter destination, time, fare] --> B[Find rides within 30 minutes]
+  B --> C[Check free seats]
+  C --> D[Show your share]
+```
  
-## Folders
-- `src/` code (backend and frontend)
-- `test/` tests
-- `docker/` Dockerfiles and compose file
-- `ppt/` link to slides
-- `demo/` link to demo video
+## 💰 Business model (planned)
+- Commission on each cab booking
+- Free users see a 30-second ad at start
+- ₹50 a month removes ads
+- SOS is never delayed by an ad
  
-## Run
+## 🛠️ Tech stack
+Python • Flask • HTML • CSS • JavaScript • Docker
+ 
+## 🚀 Run
     docker compose -f docker/docker-compose.yml up --build
  
-ADITI BHAGAT
-VANI YADAV
-AYUSH NIGAM
-PIYUSH HOTWANI
-ARADHYA GUPTA 
+Open http://localhost:3000. Try **Railway station**, **18:00**, fare **600**: your share is ₹300.
+ 
+## 📁 Structure
+```
+src/      backend and frontend code
+test/     tests for both
+docker/   Dockerfiles and compose file
+ppt/      link to slides
+demo/     link to demo video
+```
+ 
+## 👥 Team
+Aditi Bhagat • Vani Yadav • Ayush Nigam • Piyush Hotwani • Aradhya Gupta
  
