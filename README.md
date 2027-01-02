@@ -1,6 +1,6 @@
 # Silent Signal
 
-**Team name:** YOUR TEAM NAME
+**Team name:** OBSIDIAN
 
 **Access is a journey.** A community-powered campus accessibility map.
 
