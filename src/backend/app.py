@@ -3,7 +3,7 @@ from places import places
 
 app = Flask(__name__, static_folder="../frontend", static_url_path="")
 
-REWARD = 10
+REWARD = 50
 FARES = {"City market": 300, "Railway station": 600, "Mall": 400}  # sample fares
 FARES.update({p["name"]: 40 for p in places})  # sample fare inside campus
 reports, cabs, wallet = [], [], {}
