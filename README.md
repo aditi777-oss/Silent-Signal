@@ -49,7 +49,7 @@ Python • Flask • HTML • CSS • JavaScript • Docker
 ## 🚀 Run
     docker compose -f docker/docker-compose.yml up --build
  
-Open http://localhost:3000. Try **Railway station**, **18:00**, fare **600**: your share is ₹300.
+ **Railway station**, **18:00**, fare **600**: your share is ₹300.
  
 ## 📁 Structure
 ```
