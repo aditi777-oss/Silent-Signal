@@ -1,1 +1,0 @@
-"""Silent Signal prototype tests."""
