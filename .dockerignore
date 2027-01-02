@@ -1,0 +1,17 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+.idea
+.vscode
+.env
+*.token
+New Text Document.txt
+.streamlit/secrets.toml
+data/silent_signal.db
+data/uploads
+uploads
+src/backend/data/silent_signal.db
+src/backend/data/uploads
+demo/*.mp4
+ppt/*.pdf
